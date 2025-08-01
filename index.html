@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizontal Reels</title>
+    <style>
+        body {
+            margin: 0;
+            background: #111;
+            color: white;
+            font-family: sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        .scroll-container {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            gap: 16px;
+            padding: 20px;
+        }
+
+        .scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+
+        video {
+            flex: 0 0 auto;
+            width: 300px;
+            height: 500px;
+            object-fit: cover;
+            scroll-snap-align: center;
+            border-radius: 10px;
+            background: #000;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🎬 Horizontal Mini Reels</h1>
+    <div class="scroll-container">
+        <video src="https://res.cloudinary.com/demo/video/upload/w_300,h_500,c_fill/dog.mp4" autoplay muted loop
+            playsinline></video>
+        <video src="https://res.cloudinary.com/demo/video/upload/w_300,h_500,c_fill/cat.mp4" autoplay muted loop
+            playsinline></video>
+        <video src="https://res.cloudinary.com/demo/video/upload/e_grayscale,w_300,h_500,c_fill/dog.mp4" autoplay muted
+            loop playsinline></video>
+        <video src="https://res.cloudinary.com/demo/video/upload/a_hflip,w_300,h_500,c_fill/cat.mp4" autoplay muted loop
+            playsinline></video>
+        <video src="https://res.cloudinary.com/demo/video/upload/e_sepia,w_300,h_500,c_fill/dog.mp4" autoplay muted loop
+            playsinline></video>
+    </div>
+</body>
+
+</html>
